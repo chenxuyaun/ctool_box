@@ -1,0 +1,8 @@
+{
+  "identifier": "default",
+  "description": "Default capability set for AI Toolbox MVP — only core IPC, no shell/fs/network",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}
